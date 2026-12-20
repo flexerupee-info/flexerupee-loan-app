@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add your published sitemap URL here after deployment.
